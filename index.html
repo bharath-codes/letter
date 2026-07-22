@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="description" content="A heartfelt letter written with love, sincerity, and the courage to stay.">
+  <meta name="theme-color" content="#fce4ec">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <title>A Letter From My Heart</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Floating Petals Background -->
+  <div class="petals-container" id="petalsContainer" aria-hidden="true"></div>
+
+  <!-- Envelope Intro Screen -->
+  <div class="envelope-intro" id="envelopeIntro" role="button" tabindex="0" aria-label="Click to open the letter">
+    <div class="envelope-svg-wrap">
+      <svg width="130" height="100" viewBox="0 0 130 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <!-- Envelope body -->
+        <rect x="5" y="20" width="120" height="75" rx="6" fill="#f8e0d8" stroke="#d4a0a0" stroke-width="1.2"/>
+        <!-- Envelope flap -->
+        <path d="M5 26 L65 65 L125 26" fill="#ebd0c8" stroke="#d4a0a0" stroke-width="1.2" stroke-linejoin="round">
+          <animateTransform attributeName="transform" type="rotate" values="0 65 26;-15 65 26;0 65 26" dur="3s" repeatCount="indefinite"/>
+        </path>
+        <!-- Envelope bottom fold lines -->
+        <path d="M5 95 L55 58" stroke="#d4a0a0" stroke-width="0.6" opacity="0.5"/>
+        <path d="M125 95 L75 58" stroke="#d4a0a0" stroke-width="0.6" opacity="0.5"/>
+        <!-- Heart seal -->
+        <path d="M65 48 C65 44, 58 40, 55 44 C52 48, 58 55, 65 60 C72 55, 78 48, 75 44 C72 40, 65 44, 65 48Z" fill="#d4727a" opacity="0.8">
+          <animate attributeName="opacity" values="0.8;1;0.8" dur="1.5s" repeatCount="indefinite"/>
+          <animateTransform attributeName="transform" type="scale" values="1;1.08;1" dur="1.5s" repeatCount="indefinite" additive="sum" origin="65 52"/>
+        </path>
+        <!-- Small flower decorations -->
+        <circle cx="20" cy="35" r="3" fill="#e8a0b0" opacity="0.6"/>
+        <circle cx="110" cy="35" r="3" fill="#e8a0b0" opacity="0.6"/>
+        <circle cx="15" cy="85" r="2.5" fill="#c8d8a0" opacity="0.5"/>
+        <circle cx="115" cy="85" r="2.5" fill="#c8d8a0" opacity="0.5"/>
+      </svg>
+    </div>
+    <p class="envelope-text">You have a letter</p>
+    <p class="envelope-hint">tap to open</p>
+  </div>
+
+  <!-- Main Letter Content -->
+  <div class="page-wrapper">
+    <div class="letter-container" id="letterContainer">
+      <div class="letter-card">
+
+        <!-- SVG Corner Decorations - Top Left -->
+        <div class="corner-decor corner-top-left">
+          <svg viewBox="0 0 150 150" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <!-- Main vine -->
+            <path d="M0 60 Q30 55, 45 40 Q55 30, 60 0" stroke="#a8c4a0" stroke-width="1.5" fill="none" opacity="0.6"/>
+            <path d="M0 90 Q40 80, 60 55 Q75 35, 80 0" stroke="#b8d0a8" stroke-width="1.2" fill="none" opacity="0.5"/>
+            <path d="M0 40 Q20 35, 30 20 Q35 10, 35 0" stroke="#a8c4a0" stroke-width="1" fill="none" opacity="0.5"/>
+            <!-- Rose 1 (main) -->
+            <circle cx="38" cy="38" r="14" fill="#e8a0b0" opacity="0.35"/>
+            <circle cx="38" cy="38" r="10" fill="#d4889a" opacity="0.3"/>
+            <circle cx="38" cy="38" r="6" fill="#c47088" opacity="0.35"/>
+            <circle cx="38" cy="38" r="3" fill="#b05870" opacity="0.3"/>
+            <!-- Rose petals -->
+            <ellipse cx="28" cy="34" rx="7" ry="5" fill="#e8a0b0" opacity="0.3" transform="rotate(-20 28 34)"/>
+            <ellipse cx="46" cy="32" rx="6" ry="5" fill="#e8a0b0" opacity="0.25" transform="rotate(25 46 32)"/>
+            <ellipse cx="34" cy="48" rx="6" ry="4" fill="#d4889a" opacity="0.25" transform="rotate(10 34 48)"/>
+            <!-- Rose 2 (smaller) -->
+            <circle cx="18" cy="65" r="9" fill="#f0c0c8" opacity="0.3"/>
+            <circle cx="18" cy="65" r="6" fill="#e0a8b8" opacity="0.3"/>
+            <circle cx="18" cy="65" r="3.5" fill="#d090a0" opacity="0.3"/>
+            <!-- Rose 3 (bud) -->
+            <ellipse cx="62" cy="18" rx="7" ry="9" fill="#e8a0b0" opacity="0.25" transform="rotate(-30 62 18)"/>
+            <ellipse cx="62" cy="18" rx="4" ry="6" fill="#d4889a" opacity="0.25" transform="rotate(-30 62 18)"/>
+            <!-- Leaves -->
+            <ellipse cx="50" cy="52" rx="10" ry="5" fill="#a8c8a0" opacity="0.3" transform="rotate(40 50 52)"/>
+            <ellipse cx="8" cy="48" rx="8" ry="4" fill="#98b890" opacity="0.3" transform="rotate(-25 8 48)"/>
+            <ellipse cx="72" cy="12" rx="8" ry="3.5" fill="#a8c8a0" opacity="0.25" transform="rotate(55 72 12)"/>
+            <ellipse cx="28" cy="78" rx="9" ry="4" fill="#98b890" opacity="0.25" transform="rotate(15 28 78)"/>
+            <ellipse cx="10" cy="80" rx="7" ry="3" fill="#a8c8a0" opacity="0.2" transform="rotate(-10 10 80)"/>
+            <!-- Small buds / baby breath -->
+            <circle cx="55" cy="30" r="2.5" fill="#f0d0d8" opacity="0.4"/>
+            <circle cx="25" cy="22" r="2" fill="#f0d0d8" opacity="0.35"/>
+            <circle cx="8" cy="35" r="1.8" fill="#fff0f0" opacity="0.4"/>
+            <circle cx="48" cy="15" r="2" fill="#fff0f0" opacity="0.35"/>
+            <circle cx="15" cy="50" r="1.5" fill="#fff0f0" opacity="0.4"/>
+            <circle cx="30" cy="55" r="1.5" fill="#f0d0d8" opacity="0.3"/>
+            <!-- Tiny dots -->
+            <circle cx="42" cy="58" r="1" fill="#d4a0a0" opacity="0.3"/>
+            <circle cx="5" cy="72" r="1" fill="#d4a0a0" opacity="0.25"/>
+            <circle cx="68" cy="8" r="1" fill="#d4a0a0" opacity="0.25"/>
+          </svg>
+        </div>
+        <div class="corner-decor corner-top-right">
+          <svg viewBox="0 0 150 150" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M0 60 Q30 55, 45 40 Q55 30, 60 0" stroke="#a8c4a0" stroke-width="1.5" fill="none" opacity="0.6"/>
+            <path d="M0 90 Q40 80, 60 55 Q75 35, 80 0" stroke="#b8d0a8" stroke-width="1.2" fill="none" opacity="0.5"/>
+            <path d="M0 40 Q20 35, 30 20 Q35 10, 35 0" stroke="#a8c4a0" stroke-width="1" fill="none" opacity="0.5"/>
+            <circle cx="38" cy="38" r="14" fill="#e8a0b0" opacity="0.35"/>
+            <circle cx="38" cy="38" r="10" fill="#d4889a" opacity="0.3"/>
+            <circle cx="38" cy="38" r="6" fill="#c47088" opacity="0.35"/>
+            <circle cx="38" cy="38" r="3" fill="#b05870" opacity="0.3"/>
+            <ellipse cx="28" cy="34" rx="7" ry="5" fill="#e8a0b0" opacity="0.3" transform="rotate(-20 28 34)"/>
+            <ellipse cx="46" cy="32" rx="6" ry="5" fill="#e8a0b0" opacity="0.25" transform="rotate(25 46 32)"/>
+            <ellipse cx="34" cy="48" rx="6" ry="4" fill="#d4889a" opacity="0.25" transform="rotate(10 34 48)"/>
+            <circle cx="18" cy="65" r="9" fill="#f0c0c8" opacity="0.3"/>
+            <circle cx="18" cy="65" r="6" fill="#e0a8b8" opacity="0.3"/>
+            <circle cx="18" cy="65" r="3.5" fill="#d090a0" opacity="0.3"/>
+            <ellipse cx="62" cy="18" rx="7" ry="9" fill="#e8a0b0" opacity="0.25" transform="rotate(-30 62 18)"/>
+            <ellipse cx="62" cy="18" rx="4" ry="6" fill="#d4889a" opacity="0.25" transform="rotate(-30 62 18)"/>
+            <ellipse cx="50" cy="52" rx="10" ry="5" fill="#a8c8a0" opacity="0.3" transform="rotate(40 50 52)"/>
+            <ellipse cx="8" cy="48" rx="8" ry="4" fill="#98b890" opacity="0.3" transform="rotate(-25 8 48)"/>
+            <ellipse cx="72" cy="12" rx="8" ry="3.5" fill="#a8c8a0" opacity="0.25" transform="rotate(55 72 12)"/>
+            <ellipse cx="28" cy="78" rx="9" ry="4" fill="#98b890" opacity="0.25" transform="rotate(15 28 78)"/>
+            <circle cx="55" cy="30" r="2.5" fill="#f0d0d8" opacity="0.4"/>
+            <circle cx="25" cy="22" r="2" fill="#f0d0d8" opacity="0.35"/>
+            <circle cx="8" cy="35" r="1.8" fill="#fff0f0" opacity="0.4"/>
+            <circle cx="48" cy="15" r="2" fill="#fff0f0" opacity="0.35"/>
+            <circle cx="15" cy="50" r="1.5" fill="#fff0f0" opacity="0.4"/>
+          </svg>
+        </div>
+        <div class="corner-decor corner-bottom-left">
+          <svg viewBox="0 0 150 150" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M0 60 Q30 55, 45 40 Q55 30, 60 0" stroke="#a8c4a0" stroke-width="1.5" fill="none" opacity="0.6"/>
+            <path d="M0 90 Q40 80, 60 55 Q75 35, 80 0" stroke="#b8d0a8" stroke-width="1.2" fill="none" opacity="0.5"/>
+            <circle cx="38" cy="38" r="14" fill="#e8a0b0" opacity="0.35"/>
+            <circle cx="38" cy="38" r="10" fill="#d4889a" opacity="0.3"/>
+            <circle cx="38" cy="38" r="6" fill="#c47088" opacity="0.35"/>
+            <circle cx="38" cy="38" r="3" fill="#b05870" opacity="0.3"/>
+            <ellipse cx="28" cy="34" rx="7" ry="5" fill="#e8a0b0" opacity="0.3" transform="rotate(-20 28 34)"/>
+            <ellipse cx="46" cy="32" rx="6" ry="5" fill="#e8a0b0" opacity="0.25" transform="rotate(25 46 32)"/>
+            <circle cx="18" cy="65" r="9" fill="#f0c0c8" opacity="0.3"/>
+            <circle cx="18" cy="65" r="6" fill="#e0a8b8" opacity="0.3"/>
+            <circle cx="18" cy="65" r="3.5" fill="#d090a0" opacity="0.3"/>
+            <ellipse cx="50" cy="52" rx="10" ry="5" fill="#a8c8a0" opacity="0.3" transform="rotate(40 50 52)"/>
+            <ellipse cx="8" cy="48" rx="8" ry="4" fill="#98b890" opacity="0.3" transform="rotate(-25 8 48)"/>
+            <ellipse cx="28" cy="78" rx="9" ry="4" fill="#98b890" opacity="0.25" transform="rotate(15 28 78)"/>
+            <circle cx="55" cy="30" r="2.5" fill="#f0d0d8" opacity="0.4"/>
+            <circle cx="25" cy="22" r="2" fill="#f0d0d8" opacity="0.35"/>
+            <circle cx="15" cy="50" r="1.5" fill="#fff0f0" opacity="0.4"/>
+          </svg>
+        </div>
+        <div class="corner-decor corner-bottom-right">
+          <svg viewBox="0 0 150 150" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M0 60 Q30 55, 45 40 Q55 30, 60 0" stroke="#a8c4a0" stroke-width="1.5" fill="none" opacity="0.6"/>
+            <path d="M0 90 Q40 80, 60 55 Q75 35, 80 0" stroke="#b8d0a8" stroke-width="1.2" fill="none" opacity="0.5"/>
+            <circle cx="38" cy="38" r="14" fill="#e8a0b0" opacity="0.35"/>
+            <circle cx="38" cy="38" r="10" fill="#d4889a" opacity="0.3"/>
+            <circle cx="38" cy="38" r="6" fill="#c47088" opacity="0.35"/>
+            <circle cx="38" cy="38" r="3" fill="#b05870" opacity="0.3"/>
+            <ellipse cx="28" cy="34" rx="7" ry="5" fill="#e8a0b0" opacity="0.3" transform="rotate(-20 28 34)"/>
+            <ellipse cx="46" cy="32" rx="6" ry="5" fill="#e8a0b0" opacity="0.25" transform="rotate(25 46 32)"/>
+            <circle cx="18" cy="65" r="9" fill="#f0c0c8" opacity="0.3"/>
+            <circle cx="18" cy="65" r="6" fill="#e0a8b8" opacity="0.3"/>
+            <circle cx="18" cy="65" r="3.5" fill="#d090a0" opacity="0.3"/>
+            <ellipse cx="50" cy="52" rx="10" ry="5" fill="#a8c8a0" opacity="0.3" transform="rotate(40 50 52)"/>
+            <ellipse cx="8" cy="48" rx="8" ry="4" fill="#98b890" opacity="0.3" transform="rotate(-25 8 48)"/>
+            <circle cx="55" cy="30" r="2.5" fill="#f0d0d8" opacity="0.4"/>
+            <circle cx="25" cy="22" r="2" fill="#f0d0d8" opacity="0.35"/>
+          </svg>
+        </div>
+
+
+
+        <!-- SVG Floral Divider -->
+        <div class="floral-divider">
+          <svg viewBox="0 0 300 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <line x1="20" y1="20" x2="110" y2="20" stroke="#d4a0a0" stroke-width="0.8" opacity="0.4"/>
+            <line x1="190" y1="20" x2="280" y2="20" stroke="#d4a0a0" stroke-width="0.8" opacity="0.4"/>
+            <!-- Center rose -->
+            <circle cx="150" cy="20" r="8" fill="#e8a0b0" opacity="0.4"/>
+            <circle cx="150" cy="20" r="5.5" fill="#d4889a" opacity="0.35"/>
+            <circle cx="150" cy="20" r="3" fill="#c47088" opacity="0.4"/>
+            <!-- Side buds -->
+            <ellipse cx="130" cy="18" rx="5" ry="3.5" fill="#f0c0c8" opacity="0.35" transform="rotate(-15 130 18)"/>
+            <ellipse cx="170" cy="18" rx="5" ry="3.5" fill="#f0c0c8" opacity="0.35" transform="rotate(15 170 18)"/>
+            <!-- Leaves -->
+            <ellipse cx="120" cy="22" rx="8" ry="3" fill="#a8c8a0" opacity="0.3" transform="rotate(-10 120 22)"/>
+            <ellipse cx="180" cy="22" rx="8" ry="3" fill="#a8c8a0" opacity="0.3" transform="rotate(10 180 22)"/>
+            <ellipse cx="138" cy="26" rx="6" ry="2.5" fill="#98b890" opacity="0.25" transform="rotate(20 138 26)"/>
+            <ellipse cx="162" cy="26" rx="6" ry="2.5" fill="#98b890" opacity="0.25" transform="rotate(-20 162 26)"/>
+            <!-- Tiny dots -->
+            <circle cx="112" cy="18" r="1.5" fill="#f0d0d8" opacity="0.4"/>
+            <circle cx="188" cy="18" r="1.5" fill="#f0d0d8" opacity="0.4"/>
+            <circle cx="105" cy="22" r="1" fill="#fff0f0" opacity="0.4"/>
+            <circle cx="195" cy="22" r="1" fill="#fff0f0" opacity="0.4"/>
+          </svg>
+        </div>
+
+        <!-- Letter Body -->
+        <div class="letter-body">
+          <p class="letter-greeting">My Dearest,</p>
+
+          <p>I do not really know what we are right now, but if there is one thing I want to ask, it is this. Please stay with me.</p>
+
+          <p>I am not asking you to become someone you are not, or to talk to me every second. I just want the chance to keep choosing you.</p>
+
+          <!-- Inline SVG small divider -->
+          <div class="divider-line">
+            <svg viewBox="0 0 30 30" fill="none"><circle cx="15" cy="15" r="7" fill="#e8a0b0" opacity="0.3"/><circle cx="15" cy="15" r="4.5" fill="#d4889a" opacity="0.3"/><circle cx="15" cy="15" r="2.5" fill="#c47088" opacity="0.35"/><ellipse cx="8" cy="13" rx="4" ry="2" fill="#a8c8a0" opacity="0.3" transform="rotate(-30 8 13)"/><ellipse cx="22" cy="13" rx="4" ry="2" fill="#a8c8a0" opacity="0.3" transform="rotate(30 22 13)"/></svg>
+          </div>
+
+          <p>I used to think I was anxious because I had nothing else to do, but I realized that is not true. Sometimes I do feel anxious or uncertain, but those feelings do not make me want to leave you. If anything, they make me want to understand us better and become better for us.</p>
+
+          <p>I promise I will keep working on myself. I do not want to blame you for not checking on me enough, not texting enough, or not loving me the way I imagine. That has never been what I wanted. My greatest desire is not to be loved perfectly by you. It is to love you wholeheartedly, without making you carry the weight of my fears.</p>
+
+          <p class="highlight-text">When I think of you, I do not imagine grand things. I just imagine holding your fragile hand and telling you, everything is going to be okay. That is all I have ever wanted.</p>
+
+          <p>Sometimes I feel like other people come before me. I know that is a feeling, not necessarily the truth. Instead of assuming, I would rather understand you. I would rather talk to you than lose you to my own thoughts.</p>
+
+          <!-- SVG Floral Divider -->
+          <div class="floral-divider">
+            <svg viewBox="0 0 300 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <line x1="20" y1="20" x2="110" y2="20" stroke="#d4a0a0" stroke-width="0.8" opacity="0.4"/>
+              <line x1="190" y1="20" x2="280" y2="20" stroke="#d4a0a0" stroke-width="0.8" opacity="0.4"/>
+              <circle cx="150" cy="20" r="8" fill="#e8a0b0" opacity="0.4"/>
+              <circle cx="150" cy="20" r="5.5" fill="#d4889a" opacity="0.35"/>
+              <circle cx="150" cy="20" r="3" fill="#c47088" opacity="0.4"/>
+              <ellipse cx="130" cy="18" rx="5" ry="3.5" fill="#f0c0c8" opacity="0.35" transform="rotate(-15 130 18)"/>
+              <ellipse cx="170" cy="18" rx="5" ry="3.5" fill="#f0c0c8" opacity="0.35" transform="rotate(15 170 18)"/>
+              <ellipse cx="120" cy="22" rx="8" ry="3" fill="#a8c8a0" opacity="0.3" transform="rotate(-10 120 22)"/>
+              <ellipse cx="180" cy="22" rx="8" ry="3" fill="#a8c8a0" opacity="0.3" transform="rotate(10 180 22)"/>
+              <circle cx="112" cy="18" r="1.5" fill="#f0d0d8" opacity="0.4"/>
+              <circle cx="188" cy="18" r="1.5" fill="#f0d0d8" opacity="0.4"/>
+            </svg>
+          </div>
+
+          <p>I do not want to take over your space or your life. I want to be someone who brings you peace, not pressure.</p>
+
+          <p>Whatever we are, whatever this becomes, I want to fix things instead of giving up, because what I feel for you is real. I do not know what you feel about me, and that is okay. I would rather know the truth than keep guessing.</p>
+
+          <p>If communication is something we need to work on, then let us work on it together. When I text or call, it is not because I am impatient. It is because sometimes my anxiety gets louder than my heart. But I have enough patience to wait for us, thalli.</p>
+
+          <div class="divider-line">
+            <svg viewBox="0 0 30 30" fill="none"><circle cx="15" cy="15" r="7" fill="#e8a0b0" opacity="0.3"/><circle cx="15" cy="15" r="4.5" fill="#d4889a" opacity="0.3"/><circle cx="15" cy="15" r="2.5" fill="#c47088" opacity="0.35"/><ellipse cx="8" cy="13" rx="4" ry="2" fill="#a8c8a0" opacity="0.3" transform="rotate(-30 8 13)"/><ellipse cx="22" cy="13" rx="4" ry="2" fill="#a8c8a0" opacity="0.3" transform="rotate(30 22 13)"/></svg>
+          </div>
+
+          <p>There are little things you probably do not know. I mute almost everyone else so I do not miss your notifications. I still look at your photos every day. I still write about you. Not because I expect anything in return, but because you matter to me.</p>
+
+          <p>I am not telling you all this to make you feel guilty or responsible for my happiness. I just want you to know that you are important to me. There is no pressure, no expectations.</p>
+
+          <p class="highlight-text">I do not want to take over your space or your life. I want to be someone who brings you peace, not pressure.</p>
+
+          <p>And if you will let me...</p>
+        </div>
+
+        <!-- Closing -->
+        <div class="letter-closing">
+          <div class="floral-divider">
+            <svg viewBox="0 0 300 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <line x1="20" y1="20" x2="110" y2="20" stroke="#d4a0a0" stroke-width="0.8" opacity="0.4"/>
+              <line x1="190" y1="20" x2="280" y2="20" stroke="#d4a0a0" stroke-width="0.8" opacity="0.4"/>
+              <circle cx="150" cy="20" r="8" fill="#e8a0b0" opacity="0.4"/>
+              <circle cx="150" cy="20" r="5.5" fill="#d4889a" opacity="0.35"/>
+              <circle cx="150" cy="20" r="3" fill="#c47088" opacity="0.4"/>
+              <ellipse cx="130" cy="18" rx="5" ry="3.5" fill="#f0c0c8" opacity="0.35" transform="rotate(-15 130 18)"/>
+              <ellipse cx="170" cy="18" rx="5" ry="3.5" fill="#f0c0c8" opacity="0.35" transform="rotate(15 170 18)"/>
+              <ellipse cx="120" cy="22" rx="8" ry="3" fill="#a8c8a0" opacity="0.3" transform="rotate(-10 120 22)"/>
+              <ellipse cx="180" cy="22" rx="8" ry="3" fill="#a8c8a0" opacity="0.3" transform="rotate(10 180 22)"/>
+              <circle cx="112" cy="18" r="1.5" fill="#f0d0d8" opacity="0.4"/>
+              <circle cx="188" cy="18" r="1.5" fill="#f0d0d8" opacity="0.4"/>
+            </svg>
+          </div>
+
+          <div class="closing-lines">
+            <span>I would love to stay.</span>
+            <span>I would love for you to stay too.</span>
+          </div>
+
+
+
+          <div class="hearts-trail">
+            <svg viewBox="0 0 120 30" fill="none">
+              <path d="M20 12 C20 9, 15 7, 13 10 C11 13, 15 17, 20 20 C25 17, 29 13, 27 10 C25 7, 20 9, 20 12Z" fill="#d4889a" opacity="0.35"/>
+              <path d="M60 12 C60 9, 55 7, 53 10 C51 13, 55 17, 60 20 C65 17, 69 13, 67 10 C65 7, 60 9, 60 12Z" fill="#d4889a" opacity="0.25"/>
+              <path d="M100 12 C100 9, 95 7, 93 10 C91 13, 95 17, 100 20 C105 17, 109 13, 107 10 C105 7, 100 9, 100 12Z" fill="#d4889a" opacity="0.35"/>
+            </svg>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <footer class="letter-footer">
+      <p>Written from the heart, for the one who matters most</p>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
